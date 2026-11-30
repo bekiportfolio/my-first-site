@@ -16,7 +16,7 @@ console.log(qism);
 qism.style.backgroundColor = "brown";
 let pin = document.getElementById("tugma");
 pin.addEventListener("click", function () {
-    console.log(qism.style.backgroundColor);
+
     if (qism.style.backgroundColor === "brown") {
         qism.style.backgroundColor = "blue";
     } else if (qism.style.backgroundColor === "blue") {
@@ -63,13 +63,19 @@ for(let i=0;i<mevalar.length;i++){
     for(let i=2;i<=30;i+=2){
         console.log(i);
     }
-for(let a=1;a<=30;a++){
-    if(a%3==0){
-        console.log(a);
-    }
-}
+
+
 for(let x=1;x<=30;x++){
     if(x%3==0 || x%5==0){
         console.log(x);
     }
+}
+for( let a=1;a<=30;a++){
+   if (a %3==0 || a%5==0){
+    if(a%2==0){
+        console.log(a, 'juft');
+    }else{
+        console.log(a, 'toq');
+    }
+   }
 }
