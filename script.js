@@ -1,3 +1,4 @@
+"use strict";
 let ism = "Bekzod";
 let yosh = 20;
 console.log(ism, yosh);
@@ -6,7 +7,8 @@ console.log(5 + 3);
 console.log("salom" - 3);
 let soni = 3;
 let narxi = 5;
-console.log(jami = soni * narxi);
+let jami;
+console.log( jami = soni * narxi);
 let sarlavha = document.getElementById("yangi");
 console.log(sarlavha);
 sarlavha.textContent = "salom ";
@@ -79,3 +81,9 @@ for( let a=1;a<=30;a++){
     }
    }
 }
+let narxlar = [12, 45, 8, 60, 33, 5];
+let d=narxlar.length;
+let jami1=0;
+for(let y=0;y<d;y++){
+    jami1=jami1 + narxlar[y];
+}console.log(jami1);
